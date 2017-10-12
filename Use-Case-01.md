@@ -12,7 +12,7 @@
 ||3.System stores the valid habit 
 |Exception | 1. length (habit title)>20 and length(habit reason)>30 is not valid habit
 ||2. habit title is empty is not valid habit
- References: US 01.06.01
+ References| US 01.06.01
 
 #Use case 01.02.01
 
@@ -56,7 +56,7 @@
 ||2.User modify details of habit
 ||3.System store and update the information
 |Exceptions| 1. length (habit title)>20 and length(habit reason)>30 is not valid habit the system will reject the change
-References :US 01.06.01
+References |US 01.06.01
  
 
 #Use case 01.05.01
