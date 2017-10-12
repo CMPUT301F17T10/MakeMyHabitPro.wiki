@@ -1,6 +1,6 @@
 
-| Project #| Week Of|  Roy  |     |     |          |       |
-|:--------:|--------|-------|-----|-----|----------|-------|
+| Project #| Week Of| spei |feiyang|yiding|rmeng1|zijian1|
+|:--------:|--------|------|-------|------|------|-------|
 | P2       | Oct 13.||||||
 |P2   END  |       |    All Assigned Tasks   |  All Assigned Tasks   |   All Assigned Tasks  |    All Assigned Tasks      |    All Assigned Tasks   |
 | P3       | Oct 16.| Conference, Distribute Tasks |Conference, Distribute Tasks |Conference, Distribute Tasks |Conference, Distribute Tasks |Conference, Distribute Tasks | 
