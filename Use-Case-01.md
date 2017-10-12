@@ -1,5 +1,5 @@
 # Use Case 01.01.01
-|title|Description|
+|Use case 01.01.01     |     |
 |-------------|---------------|
 |Name| Add New Habit
 |Participating actor|User
@@ -11,3 +11,4 @@
 ||2. User input details of habit
 ||3.System stores the valid habit (non-empty)
 |Exception |
+
