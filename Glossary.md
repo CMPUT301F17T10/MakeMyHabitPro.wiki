@@ -30,6 +30,7 @@ USE CASE
 
 Reference: http://pmblog.accompa.com/2009/10/08/use-case-template-example-requirements-management-basics/
 --------------------------------------------------------------------------------------------------------
+
 **GPS** Global Positioning System make it possible for people with ground receivers to pinpoint their geographic location. The application is able to use their current Geo-location to help in setting the Location.
 
 **Geo-location** Geolocation is the wireless detection of the physical location of a remote device. It refers to the physical location itself.
