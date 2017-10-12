@@ -71,3 +71,32 @@
 ||2. User choose “delete”
 ||3.System delete the habit
 |Exception |  N/A
+
+
+#Use case 01.07.01
+
+|Use case   |01.07.01     |
+|-------------|---------------|
+|Name| Today Habit
+|Participating actor| User
+|Goal|  See what habit need to do today
+|Trigger| user view the habit list choose today habit
+|Precondition| user is on the profile page
+|Postcondition| search today’s habit
+|Basic Flow|1. User choose today’s habit  
+||2.The system shows the habit need to do today
+|Exceptions| 1.today has no habit
+
+#Use case 01.08.01
+
+|Use case   |01.08.01     |
+|-------------|---------------|
+|Name| Habit Type
+|Participating actor| User
+|Goal|  check the type of habit
+|Trigger| check habit details
+|Precondition| Habit exists
+|Postcondition| visual and statistical habit status
+|Basic Flow|1. show detail of habit 
+||2. and statistical habit status
+|Exceptions| N/A
