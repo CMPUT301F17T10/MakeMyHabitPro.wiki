@@ -1,4 +1,5 @@
 # Use Case 01.01.01
+|title|Description|
 |-------------|---------------|
 |Name| Add New Habit
 |Participating actor|User
