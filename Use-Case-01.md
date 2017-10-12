@@ -15,6 +15,7 @@
 ||2. habit title is empty is not valid habit
 
 #Use case 01.02.01
+
 |Use case   |01.02.01     |
 |-------------|---------------|
 |Name| Habit Plan
