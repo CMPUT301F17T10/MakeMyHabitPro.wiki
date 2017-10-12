@@ -41,3 +41,33 @@
 |Basic Flow|1. user scroll the list of the habit 
 |Exceptions| N/A
 
+#Use case 01.04.01
+
+|Use case   |01.04.01     |
+|-------------|---------------|
+|Name| Edit habit
+|Participating actor| User
+|Goal| Edit the user’s own habit
+|Trigger| user select the habit that they want to edit.
+|Precondition| user is on the profile page and change the details of a habit.
+|Postcondition| update the details of a habit successfully.
+|Basic Flow|1. System load all information 
+||2.User modify details of habit
+||3.System store and update the information
+|Exceptions| 1. length (habit title)>20 and length(habit reason)>30 is not valid habit the system will reject the change
+
+
+#Use case 01.05.01
+
+|Use case   |01.05.01     |
+|-------------|---------------|
+|Name| Delete Habit
+|Participating actor|User
+|Goal| Delete the user’s own habit
+|Trigger| user select the habit and delete 
+|Precondition| user is on the profile page
+|Postcondition| Habit will be deleted
+|Basic Flow| 1.User select habit 
+||2. User choose “delete”
+||3.System delete the habit
+|Exception |  N/A
