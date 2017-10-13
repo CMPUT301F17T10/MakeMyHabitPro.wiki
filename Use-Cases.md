@@ -7,12 +7,12 @@
 |Goal|add a new habit
 |Trigger| User choose the add a new habit option 
 |Precondition| user knows what to input,  giving it a brief title, reason, and date to start.
-|Postcondition| Record and store the habit to personal profile and it can shown in profile successfully.
+|Postcondition| Record and store the habit to personal profile and it can be shown in profile successfully.
 |Basic Flow| 1.System open the add new habit page
 ||2. User input details of habit
 ||3.System stores the valid habit 
 |Exception | 1. length (habit title)>20 and length(habit reason)>30 is not valid habit
-||2. habit title is empty is not valid habit
+||2. habit title is empty is not a valid habit
  References| US 01.06.01
 
 -----------------------------------------------------
@@ -22,11 +22,11 @@
 |Name| Habit Plan
 |Participating actor| User
 |Goal| plan the habit can regularly occur what days of the week.
-|Trigger| User choose the occur days for habit.
-|Precondition| User already in add new habit page and knows what days of the week the habit regularly  occur.
-|Postcondition| the plan stored in the add habit.
+|Trigger| User choose the occur days for the habit.
+|Precondition| User already in add new habit page and knows what days of the week the habit regularly occur.
+|Postcondition| the plan stored in the added habit.
 |Basic Flow|1. System load all information. 
-||2.User modify the information.
+||2.User modifies the information.
 ||3.System store and update the information.
 |Exceptions| N/A
 
@@ -71,7 +71,7 @@ References |US 01.06.01
 |Postcondition| Habit will be deleted
 |Basic Flow| 1.User select habit 
 ||2. User choose “delete”
-||3.System delete the habit
+||3.System deletes the habit
 |Exception |  N/A
 
 -----------------------------------------------------
@@ -108,10 +108,10 @@ References |US 01.06.01
 
 |Use case   |02.01.01, 02.02.01, 02.03.01, 02.07.01|
 |-------------|---------------|
-|Name| Add Habit Evevt
+|Name| Add Habit Event
 |Actor| User
 |Goal| Add a habit event to a completed habit
-|Trigger| User chooses add event option
+|Trigger| User chooses to add event option
 |Precondition| User has a completed habit
 |Postcondition| habit event shows on habit history
 |Flow  |1 Sys prompts user to enter information
@@ -134,7 +134,7 @@ References |US 01.06.01
 ---------------------------------------------------------------- 
 |Use case   |02.04.01|
 |-------------|---------------|
-|Name| View Habit Evevt
+|Name| View Habit Event
 |Actor| User
 |Goal| view a habit event
 |Trigger| User chooses a habit event 
@@ -143,7 +143,7 @@ References |US 01.06.01
 |Flow |1 Sys shows a list of habit event
 |     |2 User clicks a habit event
 |     |3 Sys shows all details of the habit event
-|Exceptions |3 If sys does not shows details
+|Exceptions |3 If sys does not show details
 |      |3.1 Sys displays error 
 |      |3.2 Returns to 1
 
@@ -152,10 +152,10 @@ References |US 01.06.01
 ---------------------------------------------------------------- 
 |Use case   |02.05.01, 02.06.01|
 |-------------|---------------|
-|Name| Edit Habit Evevt
+|Name| Edit Habit Event
 |Actor| User
 |Goal| Edit a habit event
-|Trigger| User chooses edit or delete option
+|Trigger| User chooses to edit or delete option
 |Precondition| User has a completed habit event
 |Postcondition| Back to a list of habit event
 |Flow  |1 Sys shows a list of habit event
@@ -164,10 +164,10 @@ References |US 01.06.01
 |      |4 User clicks edit or delete button to modify the habit event
 |      |5 User clicks save button to save change
 |      |6 System will save the modification
-|Exceptions |3 If sys does not shows details
+|Exceptions |3 If sys does not show details
 |      |3.1 Sys displays error 
 |      |3.2 Returns to 1
-|      |4 If the habit event dose not belong to user
+|      |4 If the habit event does not belong to user
 |      |4.1 Sys displays error 
 |      |4.2 Returns to 1
 |      |6 If sys does not save the modification
@@ -186,7 +186,7 @@ References |US 01.06.01
 |Name| Create User Account
 |Actor| User
 |Goal| Create an account
-|Trigger| User chooses create new account option
+|Trigger| User chooses to create new account option
 |Precondition| User does not have an account
 |Postcondition| They are able to access their account 
 |Flow  | 1. Sys prompts user to enter a Username, Password, First and Last name 
@@ -224,16 +224,16 @@ References |US 01.06.01
 |Participating Actors|user
 |Goal|view as a list my habit history most recent coming first
 |Trigger|The history button clicked
-|Precondition|User logged in and have history file already in local device or internet connected.
-|Postcondition|On success, the list of habits history displays in  reverse chronological order.
-|Basic Flow|1. The button clicked, system check the local for history file.
+|Precondition|User logged in and have history file already in local device or internet connection.
+|Postcondition|On success, the list of habits history displays in reverse chronological order.
+|Basic Flow|1. The button clicked, the system checks the local for history file.
 ||2. History file exists.Read and load data.Turn to step 4 
-||3. History file non-exists. Ask server to distribute the history file by uid. Turn to step 2
+||3. History file non-exists. Ask the server to distribute the history file by uid. Turn to step 2
 ||4. Sort the data list by reverse chronological order.
 ||5. Display the data.
 |Exception |2. Empty file. Display nothing.
 ||3.1 No-internet permission. Ask for it
-||3.2 Can’t connect to server. Through server busy exception and return to main activity(page).
+||3.2 Can’t connect to the server. Through server busy exception and return to main activity(page).
 ||3.3 The user not registered. Ask to register, turn to register page.
  
 
@@ -254,7 +254,7 @@ References |US 01.06.01
 ||5. Display the data.
 |Exception|2.1 Empty input. Display everything.
 ||2.2 Invalid input. Through invalidInputType exception.
-||3. None pass on filter. Return an empty list
+||3. None pass on the filter. Return an empty list
 
 
 ---------------------------------------------------------------- 
@@ -272,7 +272,7 @@ References |US 01.06.01
 ||3. Pass the data to the filter to get data list.
 ||4. Sort the data list by reverse chronological order.
 ||5. Display the data.
-|Exception|3. None pass on filter. Return an empty list
+|Exception|3. None pass on the filter. Return an empty list
 
 --------------------------------------------------------------------
 # Habit Following and Sharing
@@ -286,7 +286,7 @@ References |US 01.06.01
 |Precondition|1.The User is successful login 
 ||2.The follower knows the id/name of the person that he wants to follow
 |Postcondition| On success, the person who is been followed will display his habit status and recent event. 
-|Basic Flow|1.The User enters usename and password to log in his account 
+|Basic Flow|1.The User enters username and password to log in his account 
 ||2.Use the search bar to search the person he/she wants to follow 
 ||3.Click the “follow” button of the person that he wants to follow
 ||4.If the person approves, the user could see the habit list and recent event of the person. 
@@ -300,11 +300,11 @@ References |US 01.06.01
 |Name| Grant Permission to the Follow Request 
 |Participating actor| Users/ Participants
 |Goal| Approve or disapprove the follow request that sent by other users
-|Trigger| Choose the button of view follow request list 
+|Trigger| Choose the button of view to follow request list 
 |Precondition|1.The user is successfully Login 
 ||2.Receive the following request from other users 
 |Postcondition|On success, the participant can approve the request, and the user can view all the participant’s habit. 
-|Basic Flow|1.The User enters usename and password to log in his account 
+|Basic Flow|1.The User enters username and password to log in his account 
 ||2.The button of view follow request list will have “1” display
 ||3.Click the button 
 ||4.Click the Accept button to let other users follow 
@@ -337,61 +337,48 @@ References |US 01.06.01
 |Trigger| User select “Attach Current Location” button when creating a new habit event.
 |Precondition| User is creating a new habit event
 |Postcondition| A current Location was attached to the selected habit event.
-|Basic flow|
-||1. The user chooses to attach a current location to the habit event.
+|Basic flow|1. The user chooses to attach a current location to the habit event.
 ||2. App asks for GPS permission of the phone.
 ||3. If permission granted, the current GPS information will be attached to the habit event.
-|Exception|
-||3.1 Permission denied, back to the habit event menu.
+|Exception|3.1 Permission denied, back to the habit event menu.
 ||3.2 No internet connection, loading the information with a ‘cancel’ button.
 
 
-#Use Case 06.02.01
-Name: MapOfHabitEvent
-Participating actor: User
-Goal: Display a map of the habit events with location from filtered habit history list
-Trigger: User filter the habit history
-Precondition: User in habit history list menu.
-Postcondition: On success, map information displayed.
+|Use Case| 06.02.01|
+|Name| MapOfHabitEvent
+|Participating actor| User
+|Goal| Display a map of the habit events with location from filtered habit history list
+|Trigger| User filter the habit history
+|Precondition| User in habit history list menu.
+|Postcondition| On success, map information displayed.
+|Basic flow|1. User choose to filter the habit history
+||2.After the habit history list updated with filter, the map of habit events with the location also displayed.
+|Exception|2.1 No previous habit event in the updated list is attached with a location, display a null map.
+||2.2 Updated list is null, display a null map.
 
-Basic flow:
-User choose to filter the habit history
-After the habit history list updated with filter, the map of habit events with the location also displayed.
-Exception:
-     2.1 No previous habit event in the updated list is attached with a location, display a null map.
-     2.2 Updated list is null, display a null map.
+| Use Case | 06.03.01|
+|Name| MapOfEventsForFollowee
+|Actor| User
+|Goal| Display a map of the recent habit events with location from the user’s followee
+|Trigger| User selects the followee he want’s to check for recent habit events
+|Precondition| User is following some participant.s
+|Postcondition| On success, Map displayed.
+|Basic flow|1. User selects the followee
+||2.Map displayed with all other followee information
+|Exception| 2.1 Followee does not have any habit events with the location, display null map.
 
-#Use Case 06.03.01
-Name: MapOfEventsForFollowee
-Actor: User
-Goal: Display a map of the recent habit events with location from the user’s followee
-Trigger: User selects the followee he want’s to check for recent habit events
-Precondition: User is following some participant.s
-Postcondition: On success, Map displayed.
-
-Basic flow:
-User selects the followee
-Map displayed with all other followee information
-Exception:
-     2.1 Followee does not have any habit events with location, display null map.
-
-
-#Use Case 06.04.01
-Name: HighlightHabitEvent
-Actor: User
-Goal: Highlight the habit events of the user or his followee that within 5km of the current location.
-Trigger: Open map menu
-Precondition: User has previous habit event with location or user’s followee has at least one habit event with location
-Postcondition: On success, display map.
-
-Basic flow:
-Open map menu.
-Display the map with current location in the center
-Display all the events which happen within the range of 5km from user’s historic events and user’s followee’s history events
-
-Exception:
-     1.1 GPS not available for locating the current address, try to get the GPS permission from the phone.
-     1.3 No events were selected. Display null map.
+| Use Case | 06.04.01 |
+|Name| HighlightHabitEvent
+|Actor| User
+|Goal| Highlight the habit events of the user or his followee that within 5km of the current location.
+|Trigger| Open map menu
+|Precondition| User has previous habit event with location or user’s followee has at least one habit event with location
+|Postcondition| On success, display map.
+|Basic flow|1. Open map menu.
+||2.Display the map with current location in the center
+||3.Display all the events which happen within the range of 5km from user’s historic events and user’s followee’s history events
+|Exception|1.1 GPS not available for locating the current address, try to get the GPS permission from the phone.
+||1.3 No events were selected. Display null map.
 
 
 
@@ -404,12 +391,12 @@ Exception:
 |Use Case Name|offlineActivity
 |Participating Actors|user
 |Goal|to add, edit, or delete a habit event while offline, and have any of these changes synchronized once I get connectivity
-|Trigger|The internet unconnect and user add edit or delete a habit
+|Trigger|The internet connected and user add edit or delete a habit
 |Precondition|User is registered. 
 |Postcondition|On success, the data will be stored locally in update file
 |Basic Flow|1. User add, edit, or delete a habit event.
-||2. System create update file and record the action. And change the local history file.
-||3. Save both file.
+||2. The system creates update file and records the action. And change the local history file.
+||3. Save both files.
 |Exception|2. Update file already exists. Open the old one
 
 --------------------------------------------------------------------
@@ -420,11 +407,11 @@ Exception:
 |Participating Actors|system
 |Goal|synchronize update file to server sides
 |Trigger|The internet connect and update file exists
-|Precondition| User is registered. And in main page with internet and update file
+|Precondition| User is registered. And in the main page with internet and update file
 |Postcondition| On success, the data will be synchronized between client and server
-|Basic Flow|1. In Main page the system notifies the update file and internet 
+|Basic Flow|1. In the Main page, the system notifies the update file and internet 
 ||2. System load the update file line by line as queries.
 ||3. Update server query by query.
 ||4. Delete update file.
-||5. Ask server for new history data.
+||5. Ask server for new historical data.
 |Exception|3. Update file corrupt(Invalid query). Stop updating and delete the update file.
