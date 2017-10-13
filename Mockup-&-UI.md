@@ -1,0 +1,1 @@
+![](https://github.com/CMPUT301F17T10/MakeMyHabitPro/blob/master/doc/mockup/Blank%202.pdf)
