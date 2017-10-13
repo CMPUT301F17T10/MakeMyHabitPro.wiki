@@ -329,6 +329,70 @@ References |US 01.06.01
 
 -------------------------------------------------------------
 # Geolocation and Maps
+|Use Case   |  06.01.01|
+|Name| AttachLocationToEvent
+|Participating actor| User
+|Goal| User attach the current location to a habit event
+|Trigger| User select “Attach Current Location” button when creating a new habit event.
+|Precondition| User is creating a new habit event
+|Postcondition| A current Location was attached to the selected habit event.
+|Basic flow|
+||1. User choose to attach a current location to the habit event.
+||2. App ask for GPS permission of the phone.
+||3. If permission granted, the current GPS information will be attached to the habit event.
+|Exception|
+     ||3.1 Permission denied, back to the habit event menu.
+     ||3.2 No internet connection, loading the information with a ‘cancel’ button.
+
+
+#Use Case 06.02.01
+Name: MapOfHabitEvent
+Participating actor: User
+Goal: Display a map of the habit events with location from filtered habit history list
+Trigger: User filter the habit history
+Precondition: User in habit history list menu.
+Postcondition: On success, map information displayed.
+
+Basic flow:
+User choose to filter the habit history
+After the habit history list updated with filter, the map of habit events with location also displayed.
+Exception:
+     2.1 No previous habit event in the updated list is attached with a location, display a null map.
+     2.2 Updated list is null, display a null map.
+
+#Use Case 06.03.01
+Name: MapOfEventsForFollowee
+Actor: User
+Goal: Display a map of the recent habit events with location from the user’s followee
+Trigger: User select the followee he want’s to check for recent habit events
+Precondition: User is following some participant.s
+Postcondition: On success, Map displayed.
+
+Basic flow:
+User select the followee
+Map displayed with all other followee information
+Exception:
+     2.1 Followee does not have any habit events with location, display null map.
+
+
+#Use Case 06.04.01
+Name: HighlightHabitEvent
+Actor: User
+Goal: Highlight the habit events of user or his followee that within 5km of the current location.
+Trigger: Open map menu
+Precondition: User has previous habit event with location or user’s followee has at least one habit event with location
+Postcondition: On success, display map.
+
+Basic flow:
+Open map menu.
+Display the map with current location in the center
+Display all the events which happens within the range of 5km from user’s history events and user’s followee’s history events
+
+Exception:
+     1.1 GPS not available for locating current address, try to get the GPS permission from phone.
+     1.3 No events was selected. Display null map.
+
+
 
 
 ---------------------------------------------------------------
