@@ -105,7 +105,77 @@ References |US 01.06.01
 -----------------------------------------------------
 # Habit Event
 
------------------------------------------------------
+|Use case   |02.01.01, US 02.02.01, US 02.03.01, US 02.07.01|
+|-------------|---------------|
+|Name| Add Habit Evevt
+|Actor| User
+|Goal| Add a habit event to a completed habit
+|Trigger| User chooses add event option
+|Precondition| User has a completed habit
+|Postcondition| habit event shows on habit history
+|Flow  |1 Sys prompts user to enter information
+|      |2 User inputs required information
+|      |3 User inputs optional comment
+|      |4 User inputs optional photograph
+|      |5 User submits 
+|      |6 System will save user information to the database 
+|Exceptions |3 If user comments more than 20 characters
+|      |3.1 Sys displays error      
+|      |3.2 Returns to 1
+|      |4 If user inputs invalid photograph ( image to be under 65536 bytes)
+|      |4.1 Sys displays error 
+|      |4.2 Returns to 1
+|      |6 If sys does not save the user information 
+|      |6.1 Sys displays error of incorrect password or username
+|      |6.2 Returns to 1
+
+---------------------------------------------------------------- 
+|Use case   |02.04.01|
+|-------------|---------------|
+|Name| View Habit Evevt
+|Actor| User
+|Goal| view a habit event
+|Trigger| User chooses a habit event 
+|Precondition| User has a completed habit event
+|Postcondition| Back to a list of habit event
+|Flow |1 Sys shows a list of habit event
+|     |2 User clicks a habit event
+|     |3 Sys shows all details of the habit event
+|Exceptions |3 If sys does not shows details
+|      |3.1 Sys displays error 
+|      |3.2 Returns to 1
+
+
+
+---------------------------------------------------------------- 
+|Use case   |02.05.01, 02.06.01|
+|-------------|---------------|
+|Name| Edit Habit Evevt
+|Actor| User
+|Goal| Edit a habit event
+|Trigger| User chooses edit or delete option
+|Precondition| User has a completed habit event
+|Postcondition| Back to a list of habit event
+|Flow  |1 Sys shows a list of habit event
+|      |2 User clicks a habit event
+|      |3 Sys shows all details of the habit event
+|      |4 User clicks edit or delete button to modify the habit event
+|      |5 User clicks save button to save change
+|      |6 System will save the modification
+|Exceptions |3 If sys does not shows details
+|      |3.1 Sys displays error 
+|      |3.2 Returns to 1
+|      |4 If the habit event dose not belong to user
+|      |4.1 Sys displays error 
+|      |4.2 Returns to 1
+|      |6 If sys does not save the modification
+|      |6.1 Sys displays error 
+|      |6.2 Returns to 1
+
+      
+
+
+---------------------------------------------------------------- 
 
 # Profile
 
@@ -141,145 +211,5 @@ References |US 01.06.01
 |          | 3.1 Sys displays error of incorrect password or username
 |          | 3.2 Returns to 1
 
-
----------------------------------------------------------------- 
-**Use Case 3**
-
-Name: Add Habit Evevt
-
-Actor: User
-
-Goal: Add a habit event to a completed habit
-
-Trigger: User chooses add event option
-
-Precondition: User has a completed habit
-
-Postcondition: habit event shows on habit history
-
-Flow  
-
-      1) Sys prompts user to enter information
-
-      2) User inputs required information
-
-      3) User inputs optional comment
-
-      4) User inputs optional photograph
-
-      5) User submits 
-
-      6) System will save user information to the database 
-
-Exceptions
-      3) If user comments more than 20 characters
-
-      3.1) Sys displays error 
-      
-      3.2) Returns to 1
-
-      4) If user inputs invalid photograph ( image to be under 65536 bytes)
-
-      4.1) Sys displays error 
-      
-      4.2) Returns to 1
-
-      6) If sys does not save the user information 
-
-      6.1) Sys displays error of incorrect password or username
-
-      6.2) Returns to 1
-
-References
-
-      US 02.01.01, US 02.02.01, US 02.03.01, US 02.07.01 
-
----------------------------------------------------------------- 
-**Use Case 4**
-
-Name: View Habit Evevt
-
-Actor: User
-
-Goal: view a habit event
-
-Trigger: User chooses a habit event 
-
-Precondition: User has a completed habit event
-
-Postcondition: Back to a list of habit event
-
-Flow  
-
-      1) Sys shows a list of habit event
-
-      2) User clicks a habit event
-
-      3) Sys shows all details of the habit event
-
-Exceptions
-      3) If sys does not shows details
-
-      3.1) Sys displays error 
-      
-      3.2) Returns to 1
-
-      
-References
-
-      US 02.04.01
-
----------------------------------------------------------------- 
-**Use Case 5**
-
-Name: Edit Habit Evevt
-
-Actor: User
-
-Goal: Edit a habit event
-
-Trigger: User chooses edit or delete option
-
-Precondition: User has a completed habit event
-
-Postcondition: Back to a list of habit event
-
-Flow  
-
-      1) Sys shows a list of habit event
-
-      2) User clicks a habit event
-
-      3) Sys shows all details of the habit event
-
-      4) User clicks edit or delete button to modify the habit event
-
-      5) User clicks save button to save change
-      
-      6) System will save the modification
-
-Exceptions
-      3) If sys does not shows details
-
-      3.1) Sys displays error 
-      
-      3.2) Returns to 1
-
-      4) If the habit event dose not belong to user
-
-      4.1) Sys displays error 
-      
-      4.2) Returns to 1
-
-      6) If sys does not save the modification
-
-      6.1) Sys displays error 
-
-      6.2) Returns to 1
-
-      
-References
-
-      US 02.05.01, US 02.06.01
 
 ---------------------------------------------------------------- 
