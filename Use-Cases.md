@@ -348,7 +348,7 @@ References |US 01.06.01
 |Name| AttachLocationToEvent
 |Participating actor| User
 |Goal| User attach the current location to a habit event
-|Trigger| User select “Attach Current Location” button when creating a new habit event.
+|Trigger| User select “Add Location” button when creating a new habit event.
 |Precondition| User is creating a new habit event
 |Postcondition| A current Location was attached to the selected habit event.
 |Basic flow|1. The user chooses to attach a current location to the habit event.
@@ -391,9 +391,9 @@ References |US 01.06.01
 |Trigger| Open map menu
 |Precondition| User has previous habit event with location or user’s followee has at least one habit event with location
 |Postcondition| On success, display map.
-|Basic flow|1. Open map menu.
-||2.Display the map with current location in the center
-||3.Display all the events which happen within the range of 5km from user’s historic events and user’s followee’s history events
+|Basic flow|1. User opens map menu.
+||2.Sys display the map with current location in the center
+||3.Sys display all the events which happen within the range of 5km from user’s historic events and user’s followee’s history events
 |Exception|1.1 GPS not available for locating the current address, try to get the GPS permission from the phone.
 ||1.3 No events were selected. Display null map.
 
