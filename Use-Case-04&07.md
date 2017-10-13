@@ -20,9 +20,13 @@ Basic Flow:
 5. Display the data.
 
 Exception: 
+
 2. Empty file. Display nothing.
+
 3.1 No-internet permission. Ask for it
+
 3.2 Can’t connect to server. Through server busy exception and return to main activity(page).
+
 3.3 The user not registered. Ask to register, turn to register page.
  
 
@@ -47,8 +51,11 @@ Basic Flow:
 5. Display the data.
 
 Exception:
+
 2.1 Empty input. Display everything.
+
 2.2 Invalid input. Through invalidInputType exception.
+
 3. None pass on filter. Return an empty list
 
 
@@ -74,6 +81,7 @@ Basic Flow:
 5. Display the data.
 
 Exception:
+
 3. None pass on filter. Return an empty list
 
 
@@ -96,6 +104,7 @@ Basic Flow:
 3. Save both file.
 
 Exception:
+
 2. Update file already exists. Open the old one
 
 # Use Case 07.01.02
@@ -119,5 +128,6 @@ Basic Flow:
 5. Ask server for new history data.
 
 Exception:
+
 3. Update file corrupt(Invalid query). Stop updating and delete the update file.
 
