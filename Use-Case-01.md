@@ -102,3 +102,20 @@ References |US 01.06.01
 |Basic Flow|1. show detail of habit 
 ||2. and statistical habit status
 |Exceptions| N/A
+
+# Use case US 05.01.01
+
+|Use case   |05.01.01     |
+|-------------|---------------|
+|Name| Follow Other Habit
+|Participating actor| Users(Participants)
+|Goal| User can follow each other’s habit status and view the most recent event
+|Trigger| Choose the Follow option on the participant’s home page
+|Precondition|1.The User is successful login 
+||2.The follower knows the id/name of the person that he wants to follow
+|Postcondition| On success, the person who is been followed will display his habit status and recent event. 
+|Basic Flow|1.The User enters usename and password to log in his account 
+||2.Use the search bar to search the person he/she wants to follow 
+||3.Click the “follow” button of the person that he wants to follow
+||4.If the person approves, the user could see the habit list and recent event of the person. 
+|Exceptions|1.Internet connection error 
