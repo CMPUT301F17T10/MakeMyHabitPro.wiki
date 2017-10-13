@@ -103,7 +103,7 @@ References |US 01.06.01
 ||2. and statistical habit status
 |Exceptions| N/A
 
-# Use case US 05.01.01
+#Use case US 05.01.01
 
 |Use case   |05.01.01     |
 |-------------|---------------|
@@ -118,4 +118,22 @@ References |US 01.06.01
 ||2.Use the search bar to search the person he/she wants to follow 
 ||3.Click the “follow” button of the person that he wants to follow
 ||4.If the person approves, the user could see the habit list and recent event of the person. 
-|Exceptions|1.Internet connection error 
+|Exceptions|Internet connection error 
+
+#Use case US 05.02.01
+
+|Use case   |05.02.01     |
+|-------------|---------------|
+|Name| Grant Permission to the Follow Request 
+|Participating actor| Users/ Participants
+|Goal| Approve or disapprove the follow request that sent by other users
+|Trigger| Choose the button of view follow request list 
+|Precondition|1.The user is successfully Login 
+||2.Receive the following request from other users 
+|Postcondition|On success, the participant can approve the request, and the user can view all the participant’s habit. 
+|Basic Flow|1.The User enters usename and password to log in his account 
+||2.The button of view follow request list will have “1” display
+||3.Click the button 
+||4.Click the Accept button to let other users follow 
+||5.After accepting the request, the user will able to view all the participant’s habit and recent event. 
+|Exceptions|Internet connection Error
