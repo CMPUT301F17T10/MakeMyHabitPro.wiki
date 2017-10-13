@@ -2,7 +2,7 @@
 # Use Case 04.01.01
 Use Case Name：historyListView
 
-Participating Actors：user
+Participating Actors：user\r\n
 Goal: view as a list my habit history most recent coming first
 Trigger: The history button clicked
 Precondition: User logged in and have history file already in local device or internet connected.
