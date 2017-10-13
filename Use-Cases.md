@@ -230,7 +230,7 @@ References |US 01.06.01
 ||2. History file exists.Read and load data.Turn to step 4 
 ||3. History file non-exists. Ask server to distribute the history file by uid. Turn to step 2
 ||4. Sort the data list by reverse chronological order.
-|5. Display the data.
+||5. Display the data.
 |Exception |2. Empty file. Display nothing.
 ||3.1 No-internet permission. Ask for it
 ||3.2 Can’t connect to server. Through server busy exception and return to main activity(page).
