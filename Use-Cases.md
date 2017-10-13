@@ -117,17 +117,18 @@ References |US 01.06.01
 |      |2 User inputs required information
 |      |3 User inputs optional comment
 |      |4 User inputs optional photograph
-|      |5 User submits 
-|      |6 System will save user information to the database 
+|      |5 User inputs optional location
+|      |6 User submits 
+|      |7 System will save user information to the database 
 |Exceptions |3 If user comments more than 20 characters
 |      |3.1 Sys displays error      
 |      |3.2 Returns to 1
 |      |4 If user inputs invalid photograph ( image to be under 65536 bytes)
 |      |4.1 Sys displays error 
 |      |4.2 Returns to 1
-|      |6 If sys does not save the user information 
-|      |6.1 Sys displays error of incorrect password or username
-|      |6.2 Returns to 1
+|      |7 If sys does not save the user information 
+|      |7.1 Sys displays error of incorrect password or username
+|      |7.2 Returns to 1
 
 ---------------------------------------------------------------- 
 |Use case   |02.04.01|
