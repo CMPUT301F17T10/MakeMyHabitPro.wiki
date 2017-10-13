@@ -1,7 +1,7 @@
 
 |date |  | plan| 
 |-----|-----|----|
-| Monday Oct. 23 | part 3 due/part start|1. Draw UML Diagram
+| Monday Oct. 23 | part 3 due/part start|1. Draw UML Diagram||2.
  
 |P2   END  |       |    All Assigned Tasks   |  All Assigned Tasks   |   All Assigned Tasks  |    All Assigned Tasks      |    All Assigned Tasks   |
 | P3       | Oct 16.| Conference, Distribute Tasks |Conference, Distribute Tasks |Conference, Distribute Tasks |Conference, Distribute Tasks |Conference, Distribute Tasks | 
