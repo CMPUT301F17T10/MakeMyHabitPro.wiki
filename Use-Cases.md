@@ -103,6 +103,7 @@ References |US 01.06.01
 |Exceptions| N/A
 
 -----------------------------------------------------
+
 # Habit Event
 
 |Use case   |02.01.01, 02.02.01, 02.03.01, 02.07.01|
@@ -214,3 +215,61 @@ References |US 01.06.01
 
 
 ---------------------------------------------------------------- 
+
+# Habit History
+
+|Use case   |04.01.01     |
+|-------------|---------------|
+|Use Case Name|historyListView
+|Participating Actors|user
+|Goal|view as a list my habit history most recent coming first
+|Trigger|The history button clicked
+|Precondition|User logged in and have history file already in local device or internet connected.
+|Postcondition|On success, the list of habits history displays in  reverse chronological order.
+|Basic Flow|1. The button clicked, system check the local for history file.
+||2. History file exists.Read and load data.Turn to step 4 
+||3. History file non-exists. Ask server to distribute the history file by uid. Turn to step 2
+||4. Sort the data list by reverse chronological order.
+|5. Display the data.
+|Exception |2. Empty file. Display nothing.
+||3.1 No-internet permission. Ask for it
+||3.2 Can’t connect to server. Through server busy exception and return to main activity(page).
+||3.3 The user not registered. Ask to register, turn to register page.
+ 
+
+---------------------------------------------------------------- 
+
+|Use case   |04.02.01     |
+|-------------|---------------|
+|Use Case Name|historyListFilter
+|Participating Actors|user
+|Goal|filter my habit history list to show only a particular type of habit
+|Trigger|The filter button clicked
+|Precondition|User in history list already. Input the type
+|Postcondition|On success, the list of habits history displays which only contains certain type of habits
+||Basic Flow|1. The button clicked, input dialog shows up.
+||2. System read the input and make it lower-case.
+||3. Make a filter in which return a data list pass the input type.
+||4. Sort the data list by reverse chronological order.
+||5. Display the data.
+|Exception|2.1 Empty input. Display everything.
+||2.2 Invalid input. Through invalidInputType exception.
+||3. None pass on filter. Return an empty list
+
+
+---------------------------------------------------------------- 
+
+|Use case   |04.03.01     |
+|-------------|---------------|
+|Use Case Name|historyListComFilter
+|Participating Actors|user
+|Goal|filter my habit history list to show only commented habit
+|Trigger|The commented button clicked
+|Precondition|User in history list already. 
+|Postcondition|On success, the list of habits history displays which only contains commented habits
+|Basic Flow|1. The button clicked, create a comment filter.
+||2. System read and load history list.
+||3. Pass the data to the filter to get data list.
+||4. Sort the data list by reverse chronological order.
+||5. Display the data.
+|Exception|3. None pass on filter. Return an empty list
