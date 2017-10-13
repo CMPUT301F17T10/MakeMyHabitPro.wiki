@@ -24,6 +24,17 @@ USE CASE
 Reference: http://pmblog.accompa.com/2009/10/08/use-case-template-example-requirements-management-basics/
 
 -------------------------------------------------------------------------------------------------------
+# APP
+-------------------------------------------------------------------------------------------------------
+Habit Event	Refer to a single habit object
+**Habit Event list** A view object contains all habit events
+**Habit List**	A view object contains all habits
+**Creator** User that create this specific habit event
+**Detail** Refers to detail information of the habit event
+**Date** The current date or the date of the habit event
+**Location** The current location or the location of the habit event
+**Follow** Refers to follow other users and their habit events
+**Share** Refers to share habit events to others
 **GPS** Global Positioning System make it possible for people with ground receivers to pinpoint their geographic location. The application is able to use their current Geo-location to help in setting the Location.
 
 **Geo-location** Geolocation is the wireless detection of the physical location of a remote device. It refers to the physical location itself.
