@@ -29,7 +29,9 @@
 |Basic Flow|1. System load all information. 
 ||2.User modifies the information.
 ||3.System store and update the information.
-|Exceptions| N/A
+|Exceptions|3 If sys does not save information
+|      |3.1 Sys displays error      
+|      |3.2 Returns to 1
 
 -----------------------------------------------------
 
@@ -38,11 +40,14 @@
 |Name| View Habit
 |Participating actor| User
 |Goal| View the habit and details post by users or post by other users that participant follows
-|Trigger| User choose the main screen
+|Trigger| User click a habit
 |Precondition| User is following someone or posted habit
 |Postcondition| show the detail of habit
-|Basic Flow|1. user scroll the list of the habit 
-|Exceptions| N/A
+|Basic Flow|1. user click a habit
+||2. sys shows the habit detail
+|Exceptions| 2 If sys does not show detail
+|      |2.1 Sys displays error      
+|      |2.2 Returns to 1
 
 -----------------------------------------------------
 
