@@ -1,4 +1,4 @@
-*RUBRIC SPECIFICATION:
+RUBRIC SPECIFICATION:
 --------------------------------------
 * Domain established
 * Clear glossary
