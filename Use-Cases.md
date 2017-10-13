@@ -62,7 +62,9 @@
 |Basic Flow|1. System load all information 
 ||2.User modify details of habit
 ||3.System store and update the information
-|Exceptions| 1. length (habit title)>20 and length(habit reason)>30 is not valid habit the system will reject the change
+|Exceptions| 3. length (habit title)>20 and length(habit reason)>30 is not valid habit the system will reject the change
+|      |3.1 Sys displays error      
+|      |3.2 Returns to 1
 References |US 01.06.01
  
 -----------------------------------------------------
@@ -92,7 +94,9 @@ References |US 01.06.01
 |Postcondition| search today’s habit
 |Basic Flow|1. User choose today’s habit  
 ||2.The system shows the habit need to do today
-|Exceptions| 1.today has no habit
+|Exceptions| 2.today has no habit
+|      |2.1 Sys displays error      
+|      |2.2 Returns to 1
 
 -----------------------------------------------------
 
