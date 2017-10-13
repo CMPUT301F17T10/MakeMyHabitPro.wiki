@@ -11,8 +11,9 @@
 |Basic Flow| 1.System open the add new habit page
 ||2. User input details of habit
 ||3.System stores the valid habit 
-|Exception | 1. length (habit title)>20 and length(habit reason)>30 is not valid habit
-||2. habit title is empty is not a valid habit
+|Exception | 3. length (habit title)>20 and length(habit reason)>30 is not valid habit
+|      |3.1 Sys displays error 
+|      |3.2 Returns to 1
  References| US 01.06.01
 
 -----------------------------------------------------
