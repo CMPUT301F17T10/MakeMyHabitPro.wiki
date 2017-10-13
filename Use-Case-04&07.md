@@ -1,6 +1,7 @@
 
 # Use Case 04.01.01
 Use Case Name：historyListView
+
 Participating Actors：user
 Goal: view as a list my habit history most recent coming first
 Trigger: The history button clicked
@@ -21,6 +22,7 @@ Exception:
 
 # Use Case 04.02.01
 Use Case Name：historyListFilter
+
 Participating Actors：user
 Goal:  filter my habit history list to show only a particular type of habit
 Trigger: The filter button clicked
@@ -37,41 +39,6 @@ Exception:
 2.2 Invalid input. Through invalidInputType exception.
 3. None pass on filter. Return an empty list
 
-# Use Case 04.02.01
-Use Case Name：historyListFilter
-Participating Actors：user
-Goal:  filter my habit history list to show only a particular type of habit
-Trigger: The filter button clicked
-Precondition: User in history list already. Input the type
-Postcondition: On success, the list of habits history displays which only contains certain type of habits
-Basic Flow:
-1. The button clicked, input dialog shows up.
-2. System read the input and make it lower-case.
-3. Make a filter in which return a data list pass the input type.
-4. Sort the data list by reverse chronological order.
-5. Display the data.
-Exception:
-2.1 Empty input. Display everything.
-2.2 Invalid input. Through invalidInputType exception.
-3. None pass on filter. Return an empty list
-
-# Use Case 04.02.01
-Use Case Name：historyListFilter
-Participating Actors：user
-Goal:  filter my habit history list to show only a particular type of habit
-Trigger: The filter button clicked
-Precondition: User in history list already. Input the type
-Postcondition: On success, the list of habits history displays which only contains certain type of habits
-Basic Flow:
-1. The button clicked, input dialog shows up.
-2. System read the input and make it lower-case.
-3. Make a filter in which return a data list pass the input type.
-4. Sort the data list by reverse chronological order.
-5. Display the data.
-Exception:
-2.1 Empty input. Display everything.
-2.2 Invalid input. Through invalidInputType exception.
-3. None pass on filter. Return an empty list
 
 
 # Use Case 04.03.01
