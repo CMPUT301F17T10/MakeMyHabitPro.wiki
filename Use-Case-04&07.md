@@ -43,6 +43,7 @@ Exception:
 
 # Use Case 04.03.01
 Use Case Name：historyListComFilter
+
 Participating Actors：user
 Goal:  filter my habit history list to show only commented habit
 Trigger: The commented button clicked
@@ -60,6 +61,7 @@ Exception:
 
 # Use Case 07.01.01
 Use Case Name：offlineActivity
+
 Participating Actors：user
 Goal:   to add, edit, or delete a habit event while offline, and have any of these changes synchronized once I get connectivity
 Trigger: The internet unconnect and user add edit or delete a habit
@@ -74,6 +76,7 @@ Exception:
 
 # Use Case 07.01.02
 Use Case Name：updateActivity
+
 Participating Actors：system
 Goal:  synchronize update file to server sides
 Trigger: The internet connect and update file exists
