@@ -4,7 +4,7 @@
 |Wednesday Oct.18|1.decided basic model|| habit event part|friend part| habit part |map part|history part 
 | Monday Oct. 23 |1.Start UI for login and sign up page.2.UML diagram of most class;3.use case 03|part 3 due/part 4 start| UMLand the log in page| UML and the create page |UML and the create page |UML|UML and the creat page|
 |Friday Oct.27|1.start UI for main screen, and start the use case 01, and UI for new habit screen and UI for habit list ||start the use case 01|the main page|the main screen page|the main screen page| the main page
-|Monday Oct.30  |Use case 01,02 the main screen and personal habit list, view,edit, delete the habit. Doing half of use case 02 and for project get half done of the part 4 | |||||
+|Monday Oct.30  |Use case 01,02 the main screen and personal habit list, view,edit, delete the habit. Doing half of use case 02 and for project get half done of the part 4 | |doing the add habit |edit habit |todo habit |stat the habit type|stat the habit type
 |Friday Nov.3|the main screen, habit event done and start for the habit history ||||||
 |Wednesday Nov. 8|start in habit following and sharing ||||||
 |Monday Nov.13|finish project part 4 and start on maps|part 4 due and start part 5|||||
