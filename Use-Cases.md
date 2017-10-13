@@ -345,6 +345,7 @@ References |US 01.06.01
 
 
 |Use Case| 06.02.01|
+|-------------|---------------|
 |Name| MapOfHabitEvent
 |Participating actor| User
 |Goal| Display a map of the habit events with location from filtered habit history list
@@ -357,6 +358,7 @@ References |US 01.06.01
 ||2.2 Updated list is null, display a null map.
 
 | Use Case | 06.03.01|
+|-------------|---------------|
 |Name| MapOfEventsForFollowee
 |Actor| User
 |Goal| Display a map of the recent habit events with location from the user’s followee
@@ -368,6 +370,7 @@ References |US 01.06.01
 |Exception| 2.1 Followee does not have any habit events with the location, display null map.
 
 | Use Case | 06.04.01 |
+|-------------|---------------|
 |Name| HighlightHabitEvent
 |Actor| User
 |Goal| Highlight the habit events of the user or his followee that within 5km of the current location.
