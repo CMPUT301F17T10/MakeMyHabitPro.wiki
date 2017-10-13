@@ -9,5 +9,5 @@
 |Wednesday Nov. 8|start in habit following and sharing ||doing the friend |the use case 05|use case 05|the use case part|the use case 05 part
 |Monday Nov.13|finish project part 4 and start on maps|part 4 due and start part 5|the friend part|map part |mao part |map part|map part
 |Monday Nov.20|the rest of the habit history and the habit event.||the rest part|the rest part |the rest part|the rest part|the rest part
-|Friday Nov. 28|finish the rest of the friend following and sharing; hopefully can optionally attach the current location of the user and see the map of the habit events from the user following, start the use case 07,add,edit,or delete the habit event|||
+|Friday Nov. 28|finish the rest of the friend following and sharing; hopefully can optionally attach the current location of the user and see the map of the habit events from the user following, start the use case 07,add,edit,or delete the habit event||finish the friend part |finish the type of the history part| finish the map part||
 |Monday Dec.4|finish the rest of use case 06 and use case 07|part 5 due|||||
