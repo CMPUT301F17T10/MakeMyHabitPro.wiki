@@ -327,3 +327,39 @@ References |US 01.06.01
 ||3.It will display a list of his friend’s habit status base on the Participant’s ID and habit title 
 |Exceptions|Internet Connection Error 
 
+-------------------------------------------------------------
+# Geolocation and Maps
+
+
+---------------------------------------------------------------
+# Offline Behavior
+
+|Use case   |07.01.01     |
+|-------------|---------------|
+|Use Case Name|offlineActivity
+|Participating Actors|user
+|Goal|to add, edit, or delete a habit event while offline, and have any of these changes synchronized once I get connectivity
+|Trigger|The internet unconnect and user add edit or delete a habit
+|Precondition|User is registered. 
+|Postcondition|On success, the data will be stored locally in update file
+|Basic Flow|1. User add, edit, or delete a habit event.
+||2. System create update file and record the action. And change the local history file.
+||3. Save both file.
+|Exception|2. Update file already exists. Open the old one
+
+--------------------------------------------------------------------
+
+|Use case   |07.02.01     |
+|-------------|---------------|
+|Use Case Name|updateActivity
+|Participating Actors|system
+|Goal|synchronize update file to server sides
+|Trigger|The internet connect and update file exists
+|Precondition| User is registered. And in main page with internet and update file
+|Postcondition| On success, the data will be synchronized between client and server
+|Basic Flow|1. In Main page the system notifies the update file and internet 
+||2. System load the update file line by line as queries.
+||3. Update server query by query.
+||4. Delete update file.
+||5. Ask server for new history data.
+|Exception|3. Update file corrupt(Invalid query). Stop updating and delete the update file.
