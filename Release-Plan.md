@@ -1,7 +1,8 @@
 
-| Project #| Week Of| spei |feiyang|yiding|rmeng1|zijian1|
-|:--------:|--------|------|-------|------|------|-------|
-| P2       | Oct 13.||||||
+|date |  | plan| 
+|-----|-----|----|
+| Monday Oct. 23 | part 3 due/part start|1. Draw UML Diagram
+ 
 |P2   END  |       |    All Assigned Tasks   |  All Assigned Tasks   |   All Assigned Tasks  |    All Assigned Tasks      |    All Assigned Tasks   |
 | P3       | Oct 16.| Conference, Distribute Tasks |Conference, Distribute Tasks |Conference, Distribute Tasks |Conference, Distribute Tasks |Conference, Distribute Tasks | 
 | P3       | Oct 23.| UML，Unit Testing |UML，Unit Testing |UML，Unit Testing |UML，Unit Testing |UML，Unit Testing |           
