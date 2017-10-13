@@ -19,7 +19,7 @@ Basic Flow:
 4. Sort the data list by reverse chronological order.
 5. Display the data.
 
-Exception:
+Exception: 
 2. Empty file. Display nothing.
 3.1 No-internet permission. Ask for it
 3.2 Can’t connect to server. Through server busy exception and return to main activity(page).
