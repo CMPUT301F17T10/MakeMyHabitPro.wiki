@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301F17T10/MakeMyHabitPro/blob/master/doc/mockup/Blank%202.pdf)
+## You can find mock-up images in doc folder. 
