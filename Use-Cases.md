@@ -401,6 +401,7 @@ References |US 01.06.01
 ||2. The system creates update file and records the action. And change the local history file.
 ||3. Save both files.
 |Exception|2. Update file already exists. Open the old one
+||2.1 return to 1
 
 --------------------------------------------------------------------
 
@@ -418,3 +419,4 @@ References |US 01.06.01
 ||4. Delete update file.
 ||5. Ask server for new historical data.
 |Exception|3. Update file corrupt(Invalid query). Stop updating and delete the update file.
+||3.1 returns to 1
