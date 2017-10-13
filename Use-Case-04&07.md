@@ -2,11 +2,16 @@
 # Use Case 04.01.01
 Use Case Name：historyListView
 
-Participating Actors：user\r\n
+Participating Actors：user
+
 Goal: view as a list my habit history most recent coming first
+
 Trigger: The history button clicked
+
 Precondition: User logged in and have history file already in local device or internet connected.
+
 Postcondition: On success, the list of habits history displays in  reverse chronological order.
+
 Basic Flow:
 1. The button clicked, system check the local for history file.
 2. History file exists.Read and load data.Turn to step 4 
@@ -24,10 +29,15 @@ Exception:
 Use Case Name：historyListFilter
 
 Participating Actors：user
+
 Goal:  filter my habit history list to show only a particular type of habit
+
 Trigger: The filter button clicked
+
 Precondition: User in history list already. Input the type
+
 Postcondition: On success, the list of habits history displays which only contains certain type of habits
+
 Basic Flow:
 1. The button clicked, input dialog shows up.
 2. System read the input and make it lower-case.
@@ -45,10 +55,15 @@ Exception:
 Use Case Name：historyListComFilter
 
 Participating Actors：user
+
 Goal:  filter my habit history list to show only commented habit
+
 Trigger: The commented button clicked
+
 Precondition: User in history list already. 
+
 Postcondition: On success, the list of habits history displays which only contains commented habits
+
 Basic Flow:
 1. The button clicked, create a comment filter.
 2. System read and load history list.
@@ -63,10 +78,15 @@ Exception:
 Use Case Name：offlineActivity
 
 Participating Actors：user
+
 Goal:   to add, edit, or delete a habit event while offline, and have any of these changes synchronized once I get connectivity
+
 Trigger: The internet unconnect and user add edit or delete a habit
+
 Precondition: User is registered. 
+
 Postcondition: On success, the data will be stored locally in update file
+
 Basic Flow:
 1. User add, edit, or delete a habit event.
 2. System create update file and record the action. And change the local history file.
@@ -78,16 +98,22 @@ Exception:
 Use Case Name：updateActivity
 
 Participating Actors：system
+
 Goal:  synchronize update file to server sides
+
 Trigger: The internet connect and update file exists
+
 Precondition: User is registered. And in main page with internet and update file
+
 Postcondition: On success, the data will be synchronized between client and server
+
 Basic Flow:
 1. In Main page the system notifies the update file and internet 
 2. System load the update file line by line as queries.
 3. Update server query by query.
 4. Delete update file.
 5. Ask server for new history data.
+
 Exception:
 3. Update file corrupt(Invalid query). Stop updating and delete the update file.
 
