@@ -105,71 +105,42 @@ References |US 01.06.01
 -----------------------------------------------------
 # Habit Event
 
+-----------------------------------------------------
 
+# Profile
 
 |Use case   |03.01.01     |
 |-------------|---------------|
 |Name| Create User Account
-
 |Actor| User
-
 |Goal| Create an account
-
 |Trigger| User chooses create new account option
-
 |Precondition| User does not have an account
-
 |Postcondition| They are able to access their account 
-
 |Flow  | 1. Sys prompts user to enter a Username, Password, First and Last name 
-
 |      | 2. User submits the information required
-
 |      | 3. System will save user information to the database and redirect the user to their new User Page
-
 |Exceptions| If sys does not save the user information or redirect the user
-
 |          |3.1 Sys displays error of either incompatible password, not a unique username
-
 |          |3.2 Returns to 1
-
-
 
            
 ---------------------------------------------------------------------------
-**Use Case 2**
+|Use case   |03.01.01     |
+|-------------|---------------|
+|Name| Login
+|Actor| User
+|Goal| Log into user's account
+|Trigger| User chooses login account option
+|Precondition| User has an account
+|Postcondition| They have logged in and are able to complete other tasks
+|Flow   |1 Sys prompts user to enter username and password
+|       |2 User submits username and password
+|       |3 Sys grants accept to User account
+|Exceptions| 3 If Sys does not grant access
+|          | 3.1 Sys displays error of incorrect password or username
+|          | 3.2 Returns to 1
 
-Name: Login
-
-Actor: User
-
-Goal: Log into user's account
-
-Trigger: User chooses login account option
-
-Precondition: User has an account
-
-Postcondition: They have logged in and are able to complete other tasks
-
-Flow  
-
-      1) Sys prompts user to enter username and password
-
-      2) User submits username and password
-
-      3) Sys grants accept to User account
-
-Exceptions
-      
-      3) If Sys does not grant access
-
-      3.1) Sys displays error of incorrect password or username
-
-      3.2) Returns to 1
-
-References
-
-      US 03.01.01 
 
 ---------------------------------------------------------------- 
 **Use Case 3**
