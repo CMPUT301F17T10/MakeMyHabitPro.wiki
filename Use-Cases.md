@@ -107,39 +107,33 @@ References |US 01.06.01
 
 
 
-**Use Case 1**
+|Use case   |03.01.01     |
+|-------------|---------------|
+|Name| Create User Account
 
-Name: Create User Account
+|Actor| User
 
-Actor: User
+|Goal| Create an account
 
-Goal: Create an account
+|Trigger| User chooses create new account option
 
-Trigger: User chooses create new account option
+|Precondition| User does not have an account
 
-Precondition: User does not have an account
+|Postcondition| They are able to access their account 
 
-Postcondition: They are able to access their account 
+|Flow  | 1. Sys prompts user to enter a Username, Password, First and Last name 
 
-Flow  
+|      | 2. User submits the information required
 
-      1) Sys prompts user to enter a Username, Password, First and Last name 
+|      | 3. System will save user information to the database and redirect the user to their new User Page
 
-      2) User submits the information required
+|Exceptions| If sys does not save the user information or redirect the user
 
-      3) System will save user information to the database and redirect the user to their new User Page
+|          |3.1 Sys displays error of either incompatible password, not a unique username
 
-Exceptions
+|          |3.2 Returns to 1
 
-      3) If sys does not save the user information or redirect the user
 
-      3.1) Sys displays error of either incompatible password, not a unique username
-
-      3.2) Returns to 1
-
-References 
-
-      US 03.01.01 
 
            
 ---------------------------------------------------------------------------
