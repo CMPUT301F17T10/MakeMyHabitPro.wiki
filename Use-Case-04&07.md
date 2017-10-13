@@ -18,6 +18,7 @@ Basic Flow:
 3. History file non-exists. Ask server to distribute the history file by uid. Turn to step 2
 4. Sort the data list by reverse chronological order.
 5. Display the data.
+
 Exception:
 2. Empty file. Display nothing.
 3.1 No-internet permission. Ask for it
@@ -44,6 +45,7 @@ Basic Flow:
 3. Make a filter in which return a data list pass the input type.
 4. Sort the data list by reverse chronological order.
 5. Display the data.
+
 Exception:
 2.1 Empty input. Display everything.
 2.2 Invalid input. Through invalidInputType exception.
@@ -70,6 +72,7 @@ Basic Flow:
 3. Pass the data to the filter to get data list.
 4. Sort the data list by reverse chronological order.
 5. Display the data.
+
 Exception:
 3. None pass on filter. Return an empty list
 
@@ -91,6 +94,7 @@ Basic Flow:
 1. User add, edit, or delete a habit event.
 2. System create update file and record the action. And change the local history file.
 3. Save both file.
+
 Exception:
 2. Update file already exists. Open the old one
 
