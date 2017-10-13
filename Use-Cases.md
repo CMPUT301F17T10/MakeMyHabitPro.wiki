@@ -108,10 +108,11 @@ References |US 01.06.01
 |Trigger| check habit details
 |Precondition| Habit exists
 |Postcondition| visual and statistical habit status
-|Basic Flow|1. show detail of habit 
-||2. and statistical habit status
-|Exceptions| N/A
-
+|Basic Flow|1. user click a habit
+||2. sys shows a visual and statistical habit status
+|Exceptions|2. Sys does not show information
+|      |2.1 Sys displays error      
+|      |2.2 Returns to 1
 -----------------------------------------------------
 
 # Habit Event
