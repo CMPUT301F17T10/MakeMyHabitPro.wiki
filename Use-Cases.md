@@ -275,7 +275,7 @@ References |US 01.06.01
 |Exception|3. None pass on filter. Return an empty list
 
 --------------------------------------------------------------------
-Habit Following and Sharing
+# Habit Following and Sharing
 
 |Use case   |05.01.01     |
 |-------------|---------------|
