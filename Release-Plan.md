@@ -1,6 +1,6 @@
 
-|date |plan   |    | spei|feiyang|rmeng1|zijian1|yiding|
-|-----|-----|----|-----|----|-----|-----|----|
+|date |plan              |    | spei|feiyang|rmeng1|zijian1|yiding|
+|-----|-------------------|----|-----|----|-----|-----|----|
 |Wednesday Oct.18|1.decided basic model|| habit event part|friend part| habit part |map part|history part 
 | Monday Oct. 23 |1.finish the unit test and the UML diagram , and start the MainActivity |part 3 due/part 4 start| evnet activity UML and unit test for event |friend list activity uml and unit test for eventlist |habit list and Todo activity uml; and the unit test for habit |map activity uml and the unit test for habitlist |loging activity and the main activity mock uml; unit test for event|
 |Friday Oct.27|finish the SQL table part |||| 
