@@ -4,8 +4,8 @@
 |Wednesday Oct.18|1.decided basic model|| habit event part|friend part| habit part |map part|history part 
 | Monday Oct. 23 |1.finish the unit test and the UML diagram , and start the MainActivity |part 3 due/part 4 start| evnet activity UML and unit test for event |friend list activity uml and unit test for eventlist |habit list and Todo activity uml; and the unit test for habit |map activity uml and the unit test for habitlist |loging activity and the main activity mock uml; unit test for event|
 |Friday Oct.27|finish the SQL table part |||| 
-|Monday Oct.30  |1.database  | | | | |
-|Friday Nov.3|the main screen, habit event done and start for the habit history || | || |
+|Monday Oct.30|finish the login screen, create an account screen and the main screen(main activity)| | | | |
+|Friday Nov.3|finish the client data services|| | || |
 |Wednesday Nov. 8|start in habit following and sharing || ||||
 |Monday Nov.13|finish project part 4 and start on maps|part 4 due and start part 5|| | ||
 |Monday Nov.20|the rest of the habit history and the habit event.||| |||
