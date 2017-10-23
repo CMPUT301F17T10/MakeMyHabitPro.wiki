@@ -2,7 +2,7 @@
 |date |plan   |    | spei|feiyang|rmeng1|zijian1|yiding|
 |-----|-----|----|-----|----|-----|-----|----|
 |Wednesday Oct.18|1.decided basic model|| habit event part|friend part| habit part |map part|history part 
-| Monday Oct. 23 |1.finish the unit test and the UML diagram , and start the MainActivity |part 3 due/part 4 start| UMLand the log in page| UML and the create page |UML and the create page |UML|UML and the creat page|
+| Monday Oct. 23 |1.finish the unit test and the UML diagram , and start the MainActivity |part 3 due/part 4 start| evnet activity UML and unit test for event |friend list activity uml and unit test for eventlist |habit list and Todo activity uml; and the unit test for habit |map activity uml and the unit test for habitlist |loging activity and the main activity mock uml; unit test for event|
 |Friday Oct.27|1.start UI for main screen, and start the use case 01, and UI for new habit screen and UI for habit list ||start the use case 01|the main page|the main screen page|the main screen page| the main page
 |Monday Oct.30  |Use case 01,02 the main screen and personal habit list, view,edit, delete the habit. Doing half of use case 02 and for project get half done of the part 4 | |doing the add habit |edit habit |todo habit |stat the habit type|stat the habit type
 |Friday Nov.3|the main screen, habit event done and start for the habit history ||doing the habit event |edit the habit |the use case 02|the habit event |start doing the history part
