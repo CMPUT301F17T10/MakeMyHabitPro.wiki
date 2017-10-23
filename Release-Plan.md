@@ -6,8 +6,8 @@
 |Friday Oct.27|finish the SQL table part |||| 
 |Monday Oct.30|finish the login screen, create an account screen and the main screen(main activity)| | | | |
 |Friday Nov.3|finish the client data services|| | || |
-|Wednesday Nov. 8|start in habit following and sharing || ||||
-|Monday Nov.13|finish project part 4 and start on maps|part 4 due and start part 5|| | ||
-|Monday Nov.20|the rest of the habit history and the habit event.||| |||
-|Friday Nov. 28|finish the rest of the friend following and sharing; hopefully can optionally attach the current location of the user and see the map of the habit events from the user following, start the use case 07,add,edit,or delete the habit event||finish the friend part |finish the type of the history part| ||
-|Monday Dec.4|finish the rest of use case 06 and use case 07|part 5 due|||||
+|Wednesday Nov. 8|finish the habit part, can view habit list and habit details, add,edit and delete the habit from list. Can view the statistical habit status indicator of a habit || ||||
+|Monday Nov.13|1 finish the habit event part, can check the habit type and can add photo to event. And can add,edit and delete the habit. 2.For friend part can follow others and check other's habit event. 3. For "TODO" part can check the to do list for today 4.add the location to event, and can see the map of the user's habit event |part 4 due and start part 5|| | ||
+|Monday Nov.20|||| |||
+|Friday Nov. 28||| || ||
+|Monday Dec.4|fix the previous bugs and complete the WOW factor|part 5 due|||||
