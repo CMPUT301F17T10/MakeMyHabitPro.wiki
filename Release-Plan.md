@@ -3,8 +3,8 @@
 |-----|---------|----|-----|----|-----|-----|----|
 |Wednesday Oct.18|1.decided basic model|| habit event part|friend part| habit part |map part|history part 
 | Monday Oct. 23 |1.finish the unit test and the UML diagram , and start the MainActivity |part 3 due/part 4 start| evnet activity UML and unit test for event |friend list activity uml and unit test for eventlist |habit list and Todo activity uml; and the unit test for habit |map activity uml and the unit test for habitlist |loging activity and the main activity mock uml; unit test for event|
-|Friday Oct.27|finish the SQL table part |||| 
-|Monday Oct.30|finish the login screen, create an account screen and the main screen(main activity)| | | | |
+
+|Monday Oct.30|finish the login screen, create an account screen and the main screen(main activity)| |start doing the event part,(event activity and add event activity | | |
 |Friday Nov.3|finish the client data services|| | || |
 |Wednesday Nov. 8|finish the habit part, can view habit list and habit details, add,edit and delete the habit from list. Can view the statistical habit status indicator of a habit || ||||
 |Monday Nov.13|1 finish the habit event part, can check the habit type and can add photo to event. And can add,edit and delete the habit. 2.For friend part can follow others and check other's habit event. 3. For "TODO" part can check the to do list for today 4.add the location to event, and can see the map of the user's habit event |part 4 due and start part 5|| | ||
