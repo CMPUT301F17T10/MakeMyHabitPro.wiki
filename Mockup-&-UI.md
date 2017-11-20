@@ -3,23 +3,23 @@
 ### Login
 ![Login](https://github.com/CMPUT301F17T10/MakeMyHabitPro/blob/rmeng1/doc/mockup/Login.PNG)
 ### New Account
-![](https://github.com/CMPUT301F17T10/MakeMyHabitPro/blob/rmeng1/doc/rmeng1/Creat%20New%20Account.PNG)
+![](https://github.com/CMPUT301F17T10/MakeMyHabitPro/blob/rmeng1/doc/mockup/Creat%20New%20Account.PNG)
 ### Main Page
-![](https://github.com/CMPUT301F17T10/MakeMyHabitPro/blob/rmeng1/doc/rmeng1/Main%20Page.PNG)
+![](https://github.com/CMPUT301F17T10/MakeMyHabitPro/blob/rmeng1/doc/mockup/Main%20Page.PNG)
 ### To Do
-![](https://github.com/CMPUT301F17T10/MakeMyHabitPro/blob/rmeng1/doc/rmeng1/ToDo.PNG)
+![](https://github.com/CMPUT301F17T10/MakeMyHabitPro/blob/rmeng1/doc/mockup/ToDo.PNG)
 ### Habit List
-![](https://github.com/CMPUT301F17T10/MakeMyHabitPro/blob/rmeng1/doc/rmeng1/Habit%20List.PNG)
+![](https://github.com/CMPUT301F17T10/MakeMyHabitPro/blob/rmeng1/doc/mockup/Habit%20List.PNG)
 ### Add Habit
-![](https://github.com/CMPUT301F17T10/MakeMyHabitPro/blob/rmeng1/doc/rmeng1/Add%20Habit.PNG)
+![](https://github.com/CMPUT301F17T10/MakeMyHabitPro/blob/rmeng1/doc/mockup/Add%20Habit.PNG)
 ### Detail
-![](https://github.com/CMPUT301F17T10/MakeMyHabitPro/blob/rmeng1/doc/rmeng1/Habit%20Detail.PNG)
+![](https://github.com/CMPUT301F17T10/MakeMyHabitPro/blob/rmeng1/doc/mockup/Habit%20Detail.PNG)
 ### Edit Habit
-![](https://github.com/CMPUT301F17T10/MakeMyHabitPro/blob/rmeng1/doc/rmeng1/Edit%20Habit.PNG)
+![](https://github.com/CMPUT301F17T10/MakeMyHabitPro/blob/rmeng1/doc/mockup/Edit%20Habit.PNG)
 ### Habit Event List
-![](https://github.com/CMPUT301F17T10/MakeMyHabitPro/blob/rmeng1/doc/rmeng1/Event%20Habit%20List.PNG)
+![](https://github.com/CMPUT301F17T10/MakeMyHabitPro/blob/rmeng1/doc/mockup/Event%20Habit%20List.PNG)
 ### Add Habit Event
-![](https://github.com/CMPUT301F17T10/MakeMyHabitPro/blob/rmeng1/doc/rmeng1/Add%20Habit%20Event.PNG)
+![](https://github.com/CMPUT301F17T10/MakeMyHabitPro/blob/rmeng1/doc/mockup/Add%20Habit%20Event.PNG)
 ### Detail & Edit Event
 ![](https://github.com/CMPUT301F17T10/MakeMyHabitPro/blob/rmeng1/doc/mockup/Detail%20%26%20Edit%20Habit%20Event.PNG)
 ### History List
