@@ -1,0 +1,1 @@
+The wow factor is the level system. When User login for each time, they will receive Exp. When the Exp reaches next level, we will provide different Title and image as identification rewards.
