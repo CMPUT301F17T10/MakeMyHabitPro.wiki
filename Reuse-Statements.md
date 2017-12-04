@@ -3,7 +3,7 @@ Code that was reused from different sources are cited throughout the code as com
 # Resources
 https://developer.android.com/studio/index.html
 
-#Base Code
+# Base Code
 
 Skeleton of the whole app is based on "lonelyTwitter"
 MVC was referenced from "lonelyTwitter"
