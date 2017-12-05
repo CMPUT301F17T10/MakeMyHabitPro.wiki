@@ -8,7 +8,7 @@
 ### 5.rmeng1
 
 ====================================
-PLAN:
+
 ### 1. Use Cases
 ### 2. Storyboarding + UI mockup
 ### 3. Glossary
