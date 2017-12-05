@@ -2,6 +2,7 @@ Code that was reused from different sources are cited throughout the code as com
 
 # Resources
 https://developer.android.com/studio/index.html
+http://blog.csdn.net/nalw2012/article/details/49761769
 
 # Base Code
 
